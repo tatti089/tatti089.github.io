@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "io.github.tatti089.twa",
-        "sha256_cert_fingerprints": ["1A:63:88:DD:A4:B5:5F:E2:46:29:B8:83:24:7F:27:29:75:72:DE:CE:1E:50:BA:E3:A8:C9:8B:75:37:BB:74:9F"]
+        "sha256_cert_fingerprints": ["EF:F8:75:73:16:E4:BE:BE:B9:A4:2D:7B:6B:65:6D:38:B7:41:0A:E0:97:99:DA:6F:E5:CD:BD:EC:65:86:67:D2"]
       }
     }]
